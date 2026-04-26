@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+@font-face {
+    font-family: sp1;
+    src: url('../public/fonts/sp1.woff2');
+}
+
+
